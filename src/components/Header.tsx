@@ -1,0 +1,32 @@
+interface headerProps {
+  themeToggle: () => void;
+  theme: string;
+}
+function Header({ themeToggle, theme }: headerProps) {
+  return (
+    <header className="flex justify-between bg-brand-neutral-0 p-2 rounded-xl w-full dark:bg-brand-neutral-700 text-brand-neutral-0">
+      <img
+        src={
+          theme === "light"
+            ? "/assets/images/logo.svg"
+            : "/assets/images/logo-dark.svg"
+        }
+        alt="icon-logo"
+      />
+      <button
+        onClick={themeToggle}
+        className="p-2 bg-brand-neutral-600/10 rounded-xl dark:bg-brand-neutral-600"
+      >
+        <img
+          src={
+            theme === "light"
+              ? "././assets/images/icon-moon.svg"
+              : "././assets/images/icon-sun.svg"
+          }
+          alt="theme-switch icon"
+        />
+      </button>
+    </header>
+  );
+}
+export default Header;
