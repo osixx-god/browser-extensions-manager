@@ -27,7 +27,7 @@ function Extensions({ activeFilter }: extensionProps) {
     );
   }
   return (
-    <ul className="flex flex-col gap-2">
+    <ul className="flex flex-col mt-6 gap-2 md:grid md:grid-cols-2 lg:grid lg:grid-cols-3">
       {extensions
         .filter((item) => {
           if (activeFilter === "active") {
@@ -50,7 +50,7 @@ function Extensions({ activeFilter }: extensionProps) {
                 <span className="font-normal mt-1">{item.description}</span>
               </div>
             </div>
-            <div className="flex mt-3 justify-between items-center">
+            <div className="flex mt-auto justify-between items-center">
               <button
                 className="px-2 border border-brand-neutral-300/70 py-1 rounded-2xl"
                 onClick={() => removeExtension(item.name)}
