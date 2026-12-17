@@ -15,7 +15,7 @@ function Header({ themeToggle, theme }: headerProps) {
       />
       <button
         onClick={themeToggle}
-        className="p-2 bg-brand-neutral-600/10 rounded-xl dark:bg-brand-neutral-600"
+        className="p-2 bg-brand-neutral-600/10 rounded-xl dark:bg-brand-neutral-600 hover:bg-brand-neutral-600/50 dark:hover:bg-brand-neutral-800 focus:outline-none focus:ring-2 focus:ring-brand-red-400 focus:ring-offset-2 focus:ring-offset-brand-neutral-700"
       >
         <img
           src={

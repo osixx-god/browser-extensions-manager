@@ -52,7 +52,7 @@ function Extensions({ activeFilter }: extensionProps) {
             </div>
             <div className="flex mt-auto justify-between items-center">
               <button
-                className="px-2 border border-brand-neutral-300/70 py-1 rounded-2xl"
+                className="px-2 border border-brand-neutral-300/70 py-1 rounded-2xl hover:bg-brand-red-400 dark:hover:bg-brand-red-500"
                 onClick={() => removeExtension(item.name)}
               >
                 Remove
