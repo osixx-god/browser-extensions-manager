@@ -12,7 +12,7 @@ function Filter({ setActiveFilter, activeFilter }: filterProps) {
     <div className="flex flex-col  my-9 w-full px-4 gap-2 md:max-w-4xl lg:max-w-6xl md:flex-row md:justify-between md:items-center ">
       <h1 className="text-4xl font-bold mx-auto md:mx-0 ">Extensions List</h1>
 
-      <div className=" my-6 flex justify-between px-4 md:gap-3 md:my-0 ">
+      <div className=" my-6 flex items-center justify-center px-4 gap-3 md:my-0 max-[359px]:flex-col">
         <button
           onClick={() => handleFilters("all")}
           className={`px-6 py-1 rounded-2xl  ${
